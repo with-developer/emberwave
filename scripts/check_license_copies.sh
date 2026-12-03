@@ -9,7 +9,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 status=0
-for crate in emberwave-core emberwave-cli; do
+for crate in emberwave-core emberwave-wgpu emberwave-cli; do
     for file in LICENSE THIRD_PARTY_NOTICES.md; do
         if ! cmp -s "$file" "crates/$crate/$file"; then
             echo "crates/$crate/$file differs from $file: cp $file crates/$crate/$file" >&2

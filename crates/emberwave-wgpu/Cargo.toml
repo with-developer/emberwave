@@ -6,8 +6,9 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 rust-version.workspace = true
-# Not on crates.io until the maintainer takes the name (decision D75).
-publish.workspace = true
+readme = "../../README.md"
+keywords = ["pyrowave", "video", "codec", "wgpu", "webgpu"]
+categories = ["multimedia::video", "multimedia::encoding", "rendering::graphics-api"]
 
 [dependencies]
 # The hidden items of the core that this crate uses may change in any release,

@@ -9,21 +9,22 @@ members = [
 ]
 
 [workspace.package]
-version = "0.19.0"
+version = "0.20.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/with-developer/emberwave"
 rust-version = "1.87"
-# Releases are GitHub Releases; emberwave-core and emberwave-cli also go to
-# crates.io (decision D74) and do not inherit this; it keeps cargo from
+# Releases are GitHub Releases; emberwave-core, emberwave-wgpu and
+# emberwave-cli also go to crates.io (decisions D74 and D75) and do not
+# inherit this; it keeps cargo from
 # publishing the other crates by accident.
 publish = false
 
 [workspace.dependencies]
 # emberwave-wgpu uses hidden items of the core, so the two go together: the
 # exact version.
-emberwave-core = { path = "crates/emberwave-core", version = "=0.19.0" }
-emberwave-wgpu = { path = "crates/emberwave-wgpu", version = "=0.19.0" }
+emberwave-core = { path = "crates/emberwave-core", version = "=0.20.0" }
+emberwave-wgpu = { path = "crates/emberwave-wgpu", version = "=0.20.0" }
 thiserror = "2"
 proptest = "1"
 # Native backends only: GLES would need EGL and the browser backend is for the
